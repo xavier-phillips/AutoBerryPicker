@@ -1,3 +1,7 @@
+---
+name: AutoBerryPicker
+description: An autonomous, low-cost robotic arm that optically detects and picks strawberries, built as a VCE Systems Engineering Unit 3 & 4 folio project.
+---
 <div align="center">
 
 # AutoBerryPicker
